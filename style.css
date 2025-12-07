@@ -1,0 +1,51 @@
+.main-box {
+    background-color: rgba(13, 17, 23, 0.85);
+    border-radius: 16px;
+    padding: 8px;
+}
+
+.header {
+    background-image: linear-gradient(to right, #6C5CE7, #00B894);
+    border-radius: 12px;
+}
+
+.title-label {
+    color: #FFFFFF;
+    font-weight: 600;
+    margin-left: 6px;
+    font-size: 14px;
+}
+
+.entry-box {
+    padding: 6px;
+}
+
+.search-entry {
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 15px;
+    background-color: rgba(12, 12, 16, 0.95);
+    color: #EAEAEA;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.search-entry:focus {
+    border: 1px solid #6C5CE7;
+    box-shadow: 0 0 0 1px rgba(108, 92, 231, 0.4);
+    background-color: rgba(18, 18, 24, 0.98);
+}
+
+.suggestion-list {
+    background-color: rgba(10, 10, 14, 0.8);
+    border-radius: 10px;
+    padding: 6px;
+}
+
+.suggestion-label {
+    color: #EAEAEA;
+    font-size: 16px;
+}
+
+.color-bar {
+    border-radius: 4px;
+}
